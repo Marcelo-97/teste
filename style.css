@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  bottom: 0;
+}
+
+body {
+  background: #DCEBFE;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+bottom: 0;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+   background: #DCEBFE;
+  height: 100vh; 
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+width: 100%;  
+  justify-content: space-between;
+  overflow: hidden;
+  bottom: 0;
+}
+
+/* CONTENT */
+.content {
+  max-width: 500px;
+   bottom: 0;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 60px;
+  font-weight: 600;
+  font-size: 20px;
+  color: #1c3557;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 68px;
+  font-weight: 700;
+  color: #1A3453;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  text-decoration: underline;
+
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 45.51px;
+  color: #1A3453;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-decoration: underline;
+
+}
+
+/* BUTTON */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  color: #000000;
+  padding: 16px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+  text-decoration: underline;
+  width: fit-content; 
+
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.Figma {
+  width: 55.11px;
+  height: 55.11px;
+  border-radius: 6px;
+ 
+}
+.imgempresa
+{
+   width: 200px;
+  height: auto;
+}
+.group{
+   
+  bottom: 0;           /* Cola na borda de baixo */
+  right: 0;            /* Cola na borda da direita */
+  
+  /* AJUSTE DE TAMANHO AQUI */
+  height: 110vh;        /* A imagem ocupará 85% da altura da tela */
+  width: auto;         /* Mantém a proporção largura/altura original */
+  
+ 
+}
